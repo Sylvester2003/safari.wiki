@@ -4,10 +4,10 @@ Választott programozási nyelv: **Typescript**
 
 ## Tartalom:
 
-- [Felhasználói eset diagram](use-case-diagram)
-- [Felhasználói történetek](user-stories)
-- [Osztály diagram](class-diagram)
-- [Felhasználói felület terv (mockup)](mockup)
+- [Felhasználói eset diagram](Use-case-diagram)
+- [Felhasználói történetek](User-stories)
+- [Osztály diagram](Class-diagram)
+- [Felhasználói felület terv (mockup)](Mockup)
 
 ## Választott feature-ök:
 
